@@ -14,16 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
-    <script>
-      document.documentElement.classList.add('js');
-      try { if (sessionStorage.getItem('nyoc-intro')) { document.documentElement.classList.add('seen-intro'); } else { sessionStorage.setItem('nyoc-intro', '1'); } } catch (e) {}
-    </script>
-    <script src="js/main.js" defer></script>
   </head>
   <body class="page-specials"><a class="skip-link" href="#main">Перейти до вмісту</a>
-    <div class="preloader" aria-hidden="true"><span class="preloader__logo">NYOC</span><span class="preloader__sub">a Billie Eilish café</span></div>
-    <div class="progress" aria-hidden="true"></div>
-    <div class="cursor" aria-hidden="true"></div>
     <header class="header">
       <div class="container header__inner"><a class="logo" href="index.html" aria-label="Not Your Ordinary Coffee — на головну"><span class="logo__dot" aria-hidden="true"></span><span class="logo__text">NYOC</span></a>
         <input class="header__toggle" id="nav-toggle" type="checkbox" aria-label="Показати або сховати меню">
@@ -37,26 +29,25 @@
             <li class="nav__item"><a class="nav__link" href="order.html">Order</a></li>
           </ul>
         </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Змінити тему (темна / світла)"></button>
       </div>
     </header>
     <main id="main">
       <section class="page-hero page-hero--specials" aria-labelledby="page-title">
         <div class="container">
           <p class="eyebrow">Seasonal • Limited • Strange</p>
-          <h1 class="page-hero__title glitch" id="page-title" data-text="Specials">Specials</h1>
+          <h1 class="page-hero__title" id="page-title">Specials</h1>
           <p class="page-hero__lead">Сезонні напої, незвичайні поєднання та спеціальні пропозиції. Гортай вбік →</p>
         </div>
       </section>
       <section class="section" aria-labelledby="season-title">
         <div class="container">
-          <header class="section-head reveal">
+          <header class="section-head">
             <p class="eyebrow">Winter 2026</p>
-            <h2 class="section-head__title glitch" id="season-title" data-text="Сезонне меню">Сезонне меню</h2>
+            <h2 class="section-head__title" id="season-title">Сезонне меню</h2>
             <p class="section-head__text">Доступне до кінця лютого або поки не скінчиться настрій.</p>
           </header>
           <div class="snap">
-            <article class="card reveal card--special" data-tilt>
+            <article class="card card--special">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/lavender.jpg" alt="Раф у блакитній чашці" width="600" height="600" loading="lazy"></span><span class="card__badge">Новинка</span>
               </div>
               <div class="card__body">
@@ -66,7 +57,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--special" data-tilt>
+            <article class="card card--special">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/tonic.jpg" alt="Еспресо-тонік" width="600" height="600" loading="lazy"></span><span class="card__badge">Must try</span>
               </div>
               <div class="card__body">
@@ -76,7 +67,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--special" data-tilt>
+            <article class="card card--special">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/affogato.jpg" alt="Афогато" width="600" height="600" loading="lazy"></span>
               </div>
               <div class="card__body">
@@ -86,7 +77,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--special" data-tilt>
+            <article class="card card--special">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/matcha-hot.jpg" alt="Матча з піною" width="600" height="600" loading="lazy"></span><span class="card__badge">Сезон</span>
               </div>
               <div class="card__body">
@@ -96,7 +87,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--special" data-tilt>
+            <article class="card card--special">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/tiramisu.jpg" alt="Тірамісу" width="600" height="600" loading="lazy"></span>
               </div>
               <div class="card__body">
@@ -106,7 +97,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--special" data-tilt>
+            <article class="card card--special">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/cold-brew.jpg" alt="Колд брю з льодом" width="600" height="600" loading="lazy"></span>
               </div>
               <div class="card__body">
@@ -121,40 +112,34 @@
       </section>
       <section class="event" aria-labelledby="event-title">
         <div class="container event__inner">
-          <div class="event__body reveal">
+          <div class="event__body">
             <p class="eyebrow">Every Friday · 19:00</p>
             <h2 class="event__title" id="event-title">Billie<br><span class="text-neon">Fridays</span></h2>
             <p class="event__text">
               Вінілові вечори з усіма альбомами Billie Eilish від «Don't Smile at Me» до «Hit Me Hard and Soft».
               Приглушене зелене світло, авторські напої і кожен третій — від нас.
-            </p>
-            <div class="countdown" data-countdown aria-live="off">
-              <div class="countdown__cell"><span class="countdown__num" data-unit="d">00</span><span class="countdown__label">днів</span></div>
-              <div class="countdown__cell"><span class="countdown__num" data-unit="h">00</span><span class="countdown__label">годин</span></div>
-              <div class="countdown__cell"><span class="countdown__num" data-unit="m">00</span><span class="countdown__label">хвилин</span></div>
-              <div class="countdown__cell"><span class="countdown__num" data-unit="s">00</span><span class="countdown__label">секунд</span></div>
-            </div><a class="btn" href="order.html">Забронювати столик</a>
+            </p><a class="btn" href="order.html">Забронювати столик</a>
           </div>
         </div>
       </section>
       <section class="section section--alt" aria-labelledby="offers-title">
         <div class="container">
-          <header class="section-head reveal">
+          <header class="section-head">
             <p class="eyebrow">Deals</p>
-            <h2 class="section-head__title glitch" id="offers-title" data-text="Спеціальні пропозиції">Спеціальні пропозиції</h2>
+            <h2 class="section-head__title" id="offers-title">Спеціальні пропозиції</h2>
           </header>
           <div class="offers">
-            <article class="offer reveal">
+            <article class="offer">
               <p class="offer__num">−20%</p>
               <h3 class="offer__title">Early Bird</h3>
               <p class="offer__text">Щодня з 08:00 до 10:00 — знижка на будь-яку каву.</p>
             </article>
-            <article class="offer reveal">
+            <article class="offer">
               <p class="offer__num">3 = 2</p>
               <h3 class="offer__title">Billie Fridays</h3>
               <p class="offer__text">Щоп'ятниці з 19:00 вінілові вечори: кожен третій напій — від нас.</p>
             </article>
-            <article class="offer reveal">
+            <article class="offer">
               <p class="offer__num">18.12</p>
               <h3 class="offer__title">Birthday Menu</h3>
               <p class="offer__text">У день народження Billie — уся лінійка Happier Than Ever за половину ціни.</p>

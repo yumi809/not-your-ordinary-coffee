@@ -14,16 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
-    <script>
-      document.documentElement.classList.add('js');
-      try { if (sessionStorage.getItem('nyoc-intro')) { document.documentElement.classList.add('seen-intro'); } else { sessionStorage.setItem('nyoc-intro', '1'); } } catch (e) {}
-    </script>
-    <script src="js/main.js" defer></script>
   </head>
   <body class="page-menu"><a class="skip-link" href="#main">Перейти до вмісту</a>
-    <div class="preloader" aria-hidden="true"><span class="preloader__logo">NYOC</span><span class="preloader__sub">a Billie Eilish café</span></div>
-    <div class="progress" aria-hidden="true"></div>
-    <div class="cursor" aria-hidden="true"></div>
     <header class="header">
       <div class="container header__inner"><a class="logo" href="index.html" aria-label="Not Your Ordinary Coffee — на головну"><span class="logo__dot" aria-hidden="true"></span><span class="logo__text">NYOC</span></a>
         <input class="header__toggle" id="nav-toggle" type="checkbox" aria-label="Показати або сховати меню">
@@ -37,22 +29,21 @@
             <li class="nav__item"><a class="nav__link" href="order.html">Order</a></li>
           </ul>
         </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Змінити тему (темна / світла)"></button>
       </div>
     </header>
     <main id="main">
       <section class="page-hero page-hero--menu" aria-labelledby="page-title">
         <div class="container">
           <p class="eyebrow">Coffee • Matcha • Desserts • Breakfast</p>
-          <h1 class="page-hero__title glitch" id="page-title" data-text="Our Menu">Our Menu</h1>
+          <h1 class="page-hero__title" id="page-title">Our Menu</h1>
           <p class="page-hero__lead">23 позицій, і кожна названа на честь пісні Billie Eilish. Наведи курсор на фото — вони теж трохи танцюють.</p>
         </div>
       </section>
       <section class="section" aria-labelledby="gallery-title">
         <div class="container">
-          <header class="section-head reveal">
+          <header class="section-head">
             <p class="eyebrow">Gallery</p>
-            <h2 class="section-head__title glitch" id="gallery-title" data-text="Signature menu">Signature menu</h2>
+            <h2 class="section-head__title" id="gallery-title">Signature menu</h2>
             <p class="section-head__text">Обери категорію — фільтр працює на чистому CSS (:has + :checked).</p>
           </header>
           <div class="menu-board">
@@ -74,7 +65,7 @@
               </label>
             </div>
             <div class="gallery">
-              <article class="card reveal card--coffee" data-tilt>
+              <article class="card card--coffee">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/espresso.jpg" alt="Еспресо в білій чашці" width="600" height="600" loading="lazy"></span><span class="card__badge">Hot</span>
                 </div>
                 <div class="card__body">
@@ -84,7 +75,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--coffee" data-tilt>
+              <article class="card card--coffee">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/americano.jpg" alt="Американо в чорній чашці, вигляд згори" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -94,7 +85,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--coffee" data-tilt>
+              <article class="card card--coffee">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/cappuccino.jpg" alt="Капучино з латте-артом" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -104,7 +95,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--coffee" data-tilt>
+              <article class="card card--coffee">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/flat-white.jpg" alt="Флет вайт на темному дерев’яному столі" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -114,7 +105,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--coffee" data-tilt>
+              <article class="card card--coffee">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/mocha.jpg" alt="Холодне мокко з карамеллю" width="600" height="600" loading="lazy"></span><span class="card__badge">Top</span>
                 </div>
                 <div class="card__body">
@@ -124,7 +115,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--coffee" data-tilt>
+              <article class="card card--coffee">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/cold-brew.jpg" alt="Колд брю з льодом" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -134,7 +125,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--coffee" data-tilt>
+              <article class="card card--coffee">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/ocean-eyes.jpg" alt="Лате з латте-артом у чорній чашці" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -144,7 +135,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--matcha" data-tilt>
+              <article class="card card--matcha">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/matcha.jpg" alt="Айс-матча з молоком" width="600" height="600" loading="lazy"></span><span class="card__badge">Signature</span>
                 </div>
                 <div class="card__body">
@@ -154,7 +145,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--matcha" data-tilt>
+              <article class="card card--matcha">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/matcha-hot.jpg" alt="Гаряча матча з латте-артом" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -164,7 +155,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--matcha" data-tilt>
+              <article class="card card--matcha">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/chai.jpg" alt="Чай-лате в чорній чашці" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -174,7 +165,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--matcha" data-tilt>
+              <article class="card card--matcha">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/lavender.jpg" alt="Лавандовий раф у блакитній чашці" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -184,7 +175,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--matcha" data-tilt>
+              <article class="card card--matcha">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/tonic.jpg" alt="Еспресо-тонік у склянці" width="600" height="600" loading="lazy"></span><span class="card__badge">New</span>
                 </div>
                 <div class="card__body">
@@ -194,7 +185,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--dessert" data-tilt>
+              <article class="card card--dessert">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/cheesecake.jpg" alt="Чізкейк з малиновим соусом" width="600" height="600" loading="lazy"></span><span class="card__badge">Top</span>
                 </div>
                 <div class="card__body">
@@ -204,7 +195,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--dessert" data-tilt>
+              <article class="card card--dessert">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/brownie.jpg" alt="Брауні з горіхами" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -214,7 +205,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--dessert" data-tilt>
+              <article class="card card--dessert">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/affogato.jpg" alt="Афогато в білій чашці" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -224,7 +215,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--dessert" data-tilt>
+              <article class="card card--dessert">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/tiramisu.jpg" alt="Шматок тірамісу" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -234,7 +225,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--dessert" data-tilt>
+              <article class="card card--dessert">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/choco-cake.jpg" alt="Шоколадний торт" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -244,7 +235,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--dessert" data-tilt>
+              <article class="card card--dessert">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/macarons.jpg" alt="Кольорові макаруни" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -254,7 +245,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--dessert" data-tilt>
+              <article class="card card--dessert">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/cinnamon-bun.jpg" alt="Булочка з корицею" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -264,7 +255,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--food" data-tilt>
+              <article class="card card--food">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/croissant.jpg" alt="Круасан з ягодами" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -274,7 +265,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--food" data-tilt>
+              <article class="card card--food">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/avocado-toast.jpg" alt="Тост з авокадо" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -284,7 +275,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--food" data-tilt>
+              <article class="card card--food">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/egg-toast.jpg" alt="Тост з авокадо та яйцем" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -294,7 +285,7 @@
                   </p>
                 </div>
               </article>
-              <article class="card reveal card--food" data-tilt>
+              <article class="card card--food">
                 <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/acai-bowl.jpg" alt="Боул з асаї та ягодами" width="600" height="600" loading="lazy"></span>
                 </div>
                 <div class="card__body">
@@ -310,11 +301,11 @@
       </section>
       <section class="section section--alt" aria-labelledby="prices-title">
         <div class="container">
-          <header class="section-head reveal">
+          <header class="section-head">
             <p class="eyebrow">Prices</p>
-            <h2 class="section-head__title glitch" id="prices-title" data-text="Розміри та ціни">Розміри та ціни</h2>
+            <h2 class="section-head__title" id="prices-title">Розміри та ціни</h2>
           </header>
-          <div class="table-wrap reveal">
+          <div class="table-wrap">
             <table class="price-table">
               <caption>Прайс-лист NYOC, грн</caption>
               <thead>
