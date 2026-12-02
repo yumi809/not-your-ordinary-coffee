@@ -1,7 +1,7 @@
 /**
  * Конвеєр збірки «Not Your Ordinary Coffee»
  *   npm run dev   → збірка + локальний сервер browser-sync з live reload + watch
- *   npm run build → чиста збірка у dist/ (HTML, мініфікований CSS з префіксами, зображення, JS)
+ *   npm run build → чиста збірка у dist/ (HTML, мініфікований CSS з префіксами, зображення)
  */
 const { src, dest, watch, series, parallel } = require('gulp');
 const pug = require('gulp-pug');
@@ -25,7 +25,6 @@ const paths = {
     watch: 'src/scss/**/*.scss',
   },
   img: 'src/img/**/*.{jpg,jpeg,png,webp,svg,gif}',
-  js: 'src/js/**/*.js',
 };
 
 let isDev = false;
@@ -62,12 +61,7 @@ function images() {
   return src(paths.img, { encoding: false }).pipe(dest(`${paths.dist}/img`));
 }
 
-// 5. Копіювання JS (перемикач теми)
-function scripts() {
-  return src(paths.js).pipe(dest(`${paths.dist}/js`));
-}
-
-// 6. Live-сервер + watch
+// 5. Live-сервер + watch
 function reload(done) {
   browserSync.reload();
   done();
@@ -83,7 +77,6 @@ function serve(done) {
   watch(paths.pug.watch, series(html, reload));
   watch(paths.scss.watch, styles);
   watch(paths.img, series(images, reload));
-  watch(paths.js, series(scripts, reload));
   done();
 }
 
@@ -92,7 +85,7 @@ function devMode(done) {
   done();
 }
 
-const build = series(clean, parallel(html, styles, images, scripts));
+const build = series(clean, parallel(html, styles, images));
 
 exports.clean = clean;
 exports.html = html;

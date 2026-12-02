@@ -10,7 +10,7 @@ block content
   section.page-hero.page-hero--menu(aria-labelledby='page-title')
     .container
       p.eyebrow Coffee • Matcha • Desserts • Breakfast
-      h1#page-title.page-hero__title.glitch(data-text='Our Menu') Our Menu
+      h1#page-title.page-hero__title Our Menu
       p.page-hero__lead #{menuItems.length} позицій, і кожна названа на честь пісні Billie Eilish. Наведи курсор на фото — вони теж трохи танцюють.
 
   section.section(aria-labelledby='gallery-title')
@@ -33,7 +33,7 @@ block content
   section.section.section--alt(aria-labelledby='prices-title')
     .container
       +section-head('Prices', 'Розміри та ціни', null, 'prices-title')
-      .table-wrap.reveal
+      .table-wrap
         table.price-table
           caption Прайс-лист NYOC, грн
           thead

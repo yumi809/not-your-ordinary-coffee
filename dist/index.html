@@ -14,16 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
-    <script>
-      document.documentElement.classList.add('js');
-      try { if (sessionStorage.getItem('nyoc-intro')) { document.documentElement.classList.add('seen-intro'); } else { sessionStorage.setItem('nyoc-intro', '1'); } } catch (e) {}
-    </script>
-    <script src="js/main.js" defer></script>
   </head>
   <body class="page-home"><a class="skip-link" href="#main">Перейти до вмісту</a>
-    <div class="preloader" aria-hidden="true"><span class="preloader__logo">NYOC</span><span class="preloader__sub">a Billie Eilish café</span></div>
-    <div class="progress" aria-hidden="true"></div>
-    <div class="cursor" aria-hidden="true"></div>
     <header class="header">
       <div class="container header__inner"><a class="logo" href="index.html" aria-label="Not Your Ordinary Coffee — на головну"><span class="logo__dot" aria-hidden="true"></span><span class="logo__text">NYOC</span></a>
         <input class="header__toggle" id="nav-toggle" type="checkbox" aria-label="Показати або сховати меню">
@@ -37,21 +29,10 @@
             <li class="nav__item"><a class="nav__link" href="order.html">Order</a></li>
           </ul>
         </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Змінити тему (темна / світла)"></button>
       </div>
     </header>
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="spider" aria-hidden="true"><span class="spider__thread"></span>
-          <svg class="spider__body" viewBox="0 0 64 64" focusable="false">
-            <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
-              <path d="M24 28 L8 18 L2 26 M24 32 L6 32 L0 40 M24 36 L8 44 L4 54 M26 40 L14 54 L14 62"></path>
-              <path d="M40 28 L56 18 L62 26 M40 32 L58 32 L64 40 M40 36 L56 44 L60 54 M38 40 L50 54 L50 62"></path>
-            </g>
-            <ellipse cx="32" cy="34" rx="10" ry="12" fill="currentColor"></ellipse>
-            <circle cx="32" cy="20" r="6" fill="currentColor"></circle>
-          </svg>
-        </div>
         <p class="hero__vertical" aria-hidden="true">BILLIE EILISH</p>
         <div class="container hero__inner">
           <p class="hero__eyebrow">COFFEE • MUSIC • FEELINGS</p>
@@ -68,49 +49,49 @@
       </svg>
       <section class="section" aria-labelledby="explore-title">
         <div class="container">
-          <header class="section-head reveal">
+          <header class="section-head">
             <p class="eyebrow">Explore</p>
-            <h2 class="section-head__title glitch" id="explore-title" data-text="Три світи NYOC">Три світи NYOC</h2>
+            <h2 class="section-head__title" id="explore-title">Три світи NYOC</h2>
           </header>
-          <div class="features"><a class="feature reveal" href="menu.html"><span class="feature__media"><span class="feature__zoom"><img class="feature__img" src="img/matcha.jpg" alt="Айс-матча з молоком у високій склянці" width="280" height="280" loading="lazy"></span></span><span class="feature__body"><span class="feature__title">Our Menu</span><span class="feature__text">Кава, матча, авторські напої, сніданки та десерти. Темні картки з яскравими назвами.</span></span></a><a class="feature reveal" href="world.html"><span class="feature__media"><span class="feature__zoom"><img class="feature__img" src="img/billie-stage.jpg" alt="Силует на сцені в променях світла" width="280" height="280" loading="lazy"></span></span><span class="feature__body"><span class="feature__title">Our World</span><span class="feature__text">Інтер'єр, атмосфера, музика Billie на вінілі та історія кафе.</span></span></a><a class="feature reveal" href="specials.html"><span class="feature__media"><span class="feature__zoom"><img class="feature__img" src="img/americano.jpg" alt="Чорна кава в темній чашці, вигляд згори" width="280" height="280" loading="lazy"></span></span><span class="feature__body"><span class="feature__title">Specials</span><span class="feature__text">Сезонні напої, незвичайні поєднання та спеціальні пропозиції.</span></span></a>
+          <div class="features"><a class="feature" href="menu.html"><span class="feature__media"><span class="feature__zoom"><img class="feature__img" src="img/matcha.jpg" alt="Айс-матча з молоком у високій склянці" width="280" height="280" loading="lazy"></span></span><span class="feature__body"><span class="feature__title">Our Menu</span><span class="feature__text">Кава, матча, авторські напої, сніданки та десерти. Темні картки з яскравими назвами.</span></span></a><a class="feature" href="world.html"><span class="feature__media"><span class="feature__zoom"><img class="feature__img" src="img/billie-stage.jpg" alt="Силует на сцені в променях світла" width="280" height="280" loading="lazy"></span></span><span class="feature__body"><span class="feature__title">Our World</span><span class="feature__text">Інтер'єр, атмосфера, музика Billie на вінілі та історія кафе.</span></span></a><a class="feature" href="specials.html"><span class="feature__media"><span class="feature__zoom"><img class="feature__img" src="img/americano.jpg" alt="Чорна кава в темній чашці, вигляд згори" width="280" height="280" loading="lazy"></span></span><span class="feature__body"><span class="feature__title">Specials</span><span class="feature__text">Сезонні напої, незвичайні поєднання та спеціальні пропозиції.</span></span></a>
           </div>
         </div>
       </section>
       <section class="section section--tight" aria-label="NYOC у цифрах">
         <div class="container">
           <ul class="stats">
-            <li class="stat reveal"><span class="stat__num">23</span><span class="stat__label">позиції в меню</span></li>
-            <li class="stat reveal"><span class="stat__num">4</span><span class="stat__label">альбоми на вінілі</span></li>
-            <li class="stat reveal"><span class="stat__num">18.12</span><span class="stat__label">день народження Billie</span></li>
-            <li class="stat reveal"><span class="stat__num">∞</span><span class="stat__label">меланхолії</span></li>
+            <li class="stat"><span class="stat__num">23</span><span class="stat__label">позиції в меню</span></li>
+            <li class="stat"><span class="stat__num">4</span><span class="stat__label">альбоми на вінілі</span></li>
+            <li class="stat"><span class="stat__num">18.12</span><span class="stat__label">день народження Billie</span></li>
+            <li class="stat"><span class="stat__num">∞</span><span class="stat__label">меланхолії</span></li>
           </ul>
         </div>
       </section>
       <section class="section section--alt wall-section" aria-labelledby="wall-title">
         <p class="outline-text" aria-hidden="true">HAPPIER THAN EVER</p>
         <div class="container">
-          <header class="section-head reveal">
+          <header class="section-head">
             <p class="eyebrow">Our muse</p>
-            <h2 class="section-head__title glitch" id="wall-title" data-text="Billie Eilish">Billie Eilish</h2>
+            <h2 class="section-head__title" id="wall-title">Billie Eilish</h2>
             <p class="section-head__text">Уся кав’ярня — це лист любові до її музики. Кожна стіна, кожен трек і кожна назва в меню.</p>
           </header>
           <div class="wall">
-            <figure class="wall__tile reveal" data-tilt><img class="wall__img" src="img/billie-portrait.jpg" alt="Billie Eilish, портрет 2019 року" width="600" height="800" loading="lazy">
+            <figure class="wall__tile"><img class="wall__img" src="img/billie-portrait.jpg" alt="Billie Eilish, портрет 2019 року" width="600" height="800" loading="lazy">
               <figcaption class="wall__caption"><span class="wall__num">01</span><span class="wall__song">bad guy</span><span class="wall__year">2019</span></figcaption>
             </figure>
-            <figure class="wall__tile reveal" data-tilt><img class="wall__img" src="img/billie-bw.jpg" alt="Billie Eilish, чорно-біле фото з фестивалю Pukkelpop" width="600" height="800" loading="lazy">
+            <figure class="wall__tile"><img class="wall__img" src="img/billie-bw.jpg" alt="Billie Eilish, чорно-біле фото з фестивалю Pukkelpop" width="600" height="800" loading="lazy">
               <figcaption class="wall__caption"><span class="wall__num">02</span><span class="wall__song">when the party’s over</span><span class="wall__year">2019</span></figcaption>
             </figure>
-            <figure class="wall__tile reveal" data-tilt><img class="wall__img" src="img/billie-2024.jpg" alt="Billie Eilish на сцені в Інглвуді, 2024" width="600" height="800" loading="lazy">
+            <figure class="wall__tile"><img class="wall__img" src="img/billie-2024.jpg" alt="Billie Eilish на сцені в Інглвуді, 2024" width="600" height="800" loading="lazy">
               <figcaption class="wall__caption"><span class="wall__num">03</span><span class="wall__song">BIRDS OF A FEATHER</span><span class="wall__year">2024</span></figcaption>
             </figure>
-            <figure class="wall__tile reveal" data-tilt><img class="wall__img" src="img/billie-2017.jpg" alt="Billie Eilish з гітарою на сцені, Лос-Анджелес 2017" width="600" height="800" loading="lazy">
+            <figure class="wall__tile"><img class="wall__img" src="img/billie-2017.jpg" alt="Billie Eilish з гітарою на сцені, Лос-Анджелес 2017" width="600" height="800" loading="lazy">
               <figcaption class="wall__caption"><span class="wall__num">04</span><span class="wall__song">ocean eyes</span><span class="wall__year">2017</span></figcaption>
             </figure>
-            <figure class="wall__tile reveal" data-tilt><img class="wall__img" src="img/billie-flames.jpg" alt="Billie Eilish у чорній футболці з зеленим полум’ям" width="600" height="800" loading="lazy">
+            <figure class="wall__tile"><img class="wall__img" src="img/billie-flames.jpg" alt="Billie Eilish у чорній футболці з зеленим полум’ям" width="600" height="800" loading="lazy">
               <figcaption class="wall__caption"><span class="wall__num">05</span><span class="wall__song">bury a friend</span><span class="wall__year">2019</span></figcaption>
             </figure>
-            <figure class="wall__tile reveal" data-tilt><img class="wall__img" src="img/billie-2017b.jpg" alt="Billie Eilish співає у помаранчевому жилеті, 2017" width="600" height="800" loading="lazy">
+            <figure class="wall__tile"><img class="wall__img" src="img/billie-2017b.jpg" alt="Billie Eilish співає у помаранчевому жилеті, 2017" width="600" height="800" loading="lazy">
               <figcaption class="wall__caption"><span class="wall__num">06</span><span class="wall__song">idontwannabeyouanymore</span><span class="wall__year">2017</span></figcaption>
             </figure>
           </div>
@@ -118,14 +99,12 @@
       </section>
       <section class="section" aria-labelledby="now-title">
         <div class="container now">
-          <div class="now__vinyl reveal">
+          <div class="now__vinyl">
             <div class="vinyl" aria-hidden="true"></div>
           </div>
-          <article class="now__body reveal">
+          <article class="now__body">
             <p class="eyebrow">Now playing</p>
             <h2 class="now__title" id="now-title">Hit Me Hard and Soft</h2>
-            <div class="eq" aria-hidden="true"><span class="eq__bar"></span><span class="eq__bar"></span><span class="eq__bar"></span><span class="eq__bar"></span><span class="eq__bar"></span><span class="eq__bar"></span><span class="eq__bar"></span>
-            </div>
             <p class="now__text">
               У нас немає фонової музики «для галочки». Платівки Billie Eilish крутяться на програвачі з ранку до закриття,
               а щоп'ятниці ми влаштовуємо вінілові вечори з приглушеним зеленим світлом.
@@ -145,13 +124,13 @@
       </div>
       <section class="section" aria-labelledby="best-title">
         <div class="container">
-          <header class="section-head reveal">
+          <header class="section-head">
             <p class="eyebrow">Bestsellers</p>
-            <h2 class="section-head__title glitch" id="best-title" data-text="Хіти меню">Хіти меню</h2>
+            <h2 class="section-head__title" id="best-title">Хіти меню</h2>
             <p class="section-head__text">Те, що замовляють найчастіше. Наведи курсор — картка нахилиться слідом.</p>
           </header>
           <div class="gallery">
-            <article class="card reveal card--coffee" data-tilt>
+            <article class="card card--coffee">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/espresso.jpg" alt="Еспресо в білій чашці" width="600" height="600" loading="lazy"></span><span class="card__badge">Hot</span>
               </div>
               <div class="card__body">
@@ -161,7 +140,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--coffee" data-tilt>
+            <article class="card card--coffee">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/mocha.jpg" alt="Холодне мокко з карамеллю" width="600" height="600" loading="lazy"></span><span class="card__badge">Top</span>
               </div>
               <div class="card__body">
@@ -171,7 +150,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--matcha" data-tilt>
+            <article class="card card--matcha">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/matcha.jpg" alt="Айс-матча з молоком" width="600" height="600" loading="lazy"></span><span class="card__badge">Signature</span>
               </div>
               <div class="card__body">
@@ -181,7 +160,7 @@
                 </p>
               </div>
             </article>
-            <article class="card reveal card--matcha" data-tilt>
+            <article class="card card--matcha">
               <div class="card__media"><span class="card__zoom"><img class="card__img" src="img/tonic.jpg" alt="Еспресо-тонік у склянці" width="600" height="600" loading="lazy"></span><span class="card__badge">New</span>
               </div>
               <div class="card__body">
@@ -197,7 +176,7 @@
         </div>
       </section>
       <section class="section section--alt" aria-labelledby="cta-title">
-        <div class="container cta reveal">
+        <div class="container cta">
           <h2 class="cta__title" id="cta-title">Замовляй онлайн —<br><span class="text-neon">забирай без черги</span></h2>
           <p class="cta__text">Обери напій, розмір і добавки, а ми приготуємо все до твого приходу.</p><a class="btn" href="order.html">Order now</a>
         </div>

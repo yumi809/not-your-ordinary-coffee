@@ -35,7 +35,7 @@ not-your-ordinary-coffee/
 │   │   ├── layout.pug        базовий макет (block vars / title / content)
 │   │   ├── _header.pug       шапка (include)
 │   │   ├── _footer.pug       підвал (include)
-│   │   ├── _mixins.pug       12 міксинів: nav-item, button, card, wall-tile, stat, feature, price, section-head, form-field, choice, drip, spider
+│   │   ├── _mixins.pug       11 міксинів: nav-item, button, card, wall-tile, stat, feature, price, section-head, form-field, choice, drip
 │   │   ├── _credits.pug      автори фото (Wikimedia Commons)
 │   │   ├── _data.pug         масиви даних для циклів each
 │   │   └── index / menu / world / specials / order .pug
@@ -48,10 +48,9 @@ not-your-ordinary-coffee/
 │   │   ├── _components.scss  кнопки (@extend), картки, галерея, таблиця, форма, карусель…
 │   │   ├── _animations.scss  @keyframes
 │   │   ├── _pages.scss       герої сторінок (@each), блоки головної
-│   │   ├── _effects.scss     заставка, курсор, зерно, поява, нахил, стіна Billie, фільтр меню
+│   │   ├── _effects.scss     стіна Billie, фільтр меню, подія Billie Fridays
 │   │   └── _utilities.scss   утиліти (@each, @for)
-│   ├── img/                  фото + favicon.svg
-│   └── js/main.js            тема, поява при скролі, 3D-нахил, курсор, прогрес, відлік
+│   └── img/                  фото + favicon.svg
 └── dist/                     результат збірки (генерується)
 ```
 
@@ -65,7 +64,7 @@ npm run dev        # збірка + локальний сервер з live relo
 npm run build      # фінальна збірка у dist/
 ```
 
-Після `npm run build` у `dist/` з'являються: `*.html`, `css/style.css` (з префіксами, мініфікований), `img/`, `js/main.js`.
+Після `npm run build` у `dist/` з'являються: `*.html`, `css/style.css` (з префіксами, мініфікований), `img/`.
 
 ## Сайт онлайн
 
@@ -94,22 +93,15 @@ git push
 - **Адаптивність (360–1440 px).** Mobile first, `clamp()` для шрифтів і відступів, `repeat(auto-fill, minmax(…))` для галерей, бургер-меню без JS (`:checked`).
 - **Анімації.**
   - `transition`: кнопки, картки, посилання меню.
-  - `@keyframes` з `infinite`: неонове мерехтіння (`flicker`), платівка (`spin`), еквалайзер (`eq`), біжучий рядок (`marquee`), погойдування фото при наведенні (`sway`).
-  - `@keyframes` з `forwards`: поява блоків (`fade-up`), неоновий «слайм» (`drip`).
+  - `@keyframes` з `infinite`: неонове мерехтіння (`flicker`), біжучий рядок (`marquee`), погойдування фото при наведенні (`sway`).
+  - `@keyframes` з `forwards`: поява заголовка на головній (`fade-up`).
 - **Фото в меню.** При наведенні зображення наближається (`transform: scale` + `transition`) і злегка погойдується (`animation: sway`).
 - **Сучасний CSS.** `aspect-ratio`, `:has()` (підсвітка обраних опцій і помилок форми), `scroll-snap` (карусель Specials), `position: sticky` (бокова панель), `:target` (повідомлення після відправки форми).
 
-## Ефекти (JS + CSS)
+## Ефекти (тільки CSS, без JavaScript)
 
-- **Заставка** з неоновим логотипом (`@keyframes preloader-out` … `forwards`), показується раз за сесію.
-- **Поява блоків при прокрутці**: `IntersectionObserver` додає `.is-visible`, CSS-`transition` для `opacity`, `transform` і `filter: blur`.
-- **3D-нахил карток** за курсором (`perspective` + `rotateX/rotateY` через CSS-змінні).
-- **Неоновий курсор** (`mix-blend-mode: difference`) і **смужка прогресу** прокрутки.
-- **Зерно плівки** поверх сторінки: SVG-шум і `@keyframes grain`.
-- **Павук** на павутинці в герої (відсилання до кліпу «you should see me in a crown»).
 - **Стіна Billie**: зелений дуотон (`mix-blend-mode: multiply` + `grayscale`), при наведенні фото стає кольоровим.
 - **Фільтр меню на чистому CSS**: радіокнопки + `:has(:checked)`, правила згенеровані через `@each`.
-- **Зворотний відлік** до найближчої п'ятниці 19:00 (Billie Fridays).
 
 ## Фото
 

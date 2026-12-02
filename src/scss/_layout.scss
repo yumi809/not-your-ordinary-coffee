@@ -44,7 +44,6 @@
     border-radius: 50%;
     background-color: var(--c-accent);
     box-shadow: var(--glow);
-    animation: pulse 2.4s ease-in-out infinite;
   }
 
   &__text {
@@ -206,33 +205,6 @@
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
-}
-
-// --- Перемикач теми ---
-.theme-toggle {
-  @include flex-center;
-  flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--c-line);
-  border-radius: 50%;
-  background-color: transparent;
-  cursor: pointer;
-  transition: transform $duration-base $ease, border-color $duration-fast;
-
-  &::before {
-    content: '';
-    width: 18px;
-    height: 18px;
-    border: 2px solid var(--c-accent);
-    border-radius: 50%;
-    background-image: linear-gradient(90deg, var(--c-accent) 50%, transparent 50%);
-  }
-
-  &:hover {
-    border-color: var(--c-accent);
-    transform: rotate(180deg);
-  }
 }
 
 // --- Секції ---

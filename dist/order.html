@@ -14,16 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
-    <script>
-      document.documentElement.classList.add('js');
-      try { if (sessionStorage.getItem('nyoc-intro')) { document.documentElement.classList.add('seen-intro'); } else { sessionStorage.setItem('nyoc-intro', '1'); } } catch (e) {}
-    </script>
-    <script src="js/main.js" defer></script>
   </head>
   <body class="page-order"><a class="skip-link" href="#main">Перейти до вмісту</a>
-    <div class="preloader" aria-hidden="true"><span class="preloader__logo">NYOC</span><span class="preloader__sub">a Billie Eilish café</span></div>
-    <div class="progress" aria-hidden="true"></div>
-    <div class="cursor" aria-hidden="true"></div>
     <header class="header">
       <div class="container header__inner"><a class="logo" href="index.html" aria-label="Not Your Ordinary Coffee — на головну"><span class="logo__dot" aria-hidden="true"></span><span class="logo__text">NYOC</span></a>
         <input class="header__toggle" id="nav-toggle" type="checkbox" aria-label="Показати або сховати меню">
@@ -37,14 +29,13 @@
             <li class="nav__item"><a class="nav__link is-active" href="order.html" aria-current="page">Order</a></li>
           </ul>
         </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Змінити тему (темна / світла)"></button>
       </div>
     </header>
     <main id="main">
       <section class="page-hero page-hero--order" aria-labelledby="page-title">
         <div class="container">
           <p class="eyebrow">Order online</p>
-          <h1 class="page-hero__title glitch" id="page-title" data-text="Order">Order</h1>
+          <h1 class="page-hero__title" id="page-title">Order</h1>
           <p class="page-hero__lead">Заповни форму — і твій напій чекатиме на баристі, поки ти йдеш до нас.</p>
         </div>
       </section>

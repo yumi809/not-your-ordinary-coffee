@@ -1,169 +1,10 @@
 // =============================================================
-//  Effects: заставка, курсор, прогрес, зерно, поява при скролі,
-//  3D-нахил, павук, стіна Billie, фільтр меню, подія з відліком
+//  Effects: стіна Billie, фільтр меню, подія
 // =============================================================
 @use 'sass:color';
 @use 'sass:math';
 @use 'variables' as *;
 @use 'mixins' as *;
-
-// --- Зерно плівки поверх усього сайту ---
-body::after {
-  content: '';
-  position: fixed;
-  inset: -50%;
-  z-index: 90;
-  pointer-events: none;
-  opacity: 0.07;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  animation: grain 0.9s steps(4) infinite;
-}
-
-[data-theme='light'] body::after {
-  opacity: 0.05;
-}
-
-// --- Заставка (animation … forwards) ---
-.preloader {
-  @include flex-center($space);
-  position: fixed;
-  inset: 0;
-  z-index: 200;
-  flex-direction: column;
-  background-color: $color-black;
-  pointer-events: none;
-  animation: preloader-out 0.6s $ease 1.1s forwards;
-
-  &__logo {
-    font-family: $font-display;
-    font-stretch: 125%;
-    font-size: clamp(3rem, 12vw, 7rem);
-    font-weight: 900;
-    color: $color-neon;
-    animation: flicker 1.2s linear infinite;
-  }
-
-  &__sub {
-    font-family: $font-mono;
-    font-size: 0.8rem;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: $color-white;
-  }
-}
-
-// заставку показуємо лише один раз за сесію (main.js додає клас)
-.seen-intro .preloader {
-  display: none;
-}
-
-// --- Прогрес прокрутки ---
-.progress {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 60;
-  width: 100%;
-  height: 3px;
-  background-color: var(--c-accent);
-  box-shadow: var(--glow);
-  transform: scaleX(var(--progress, 0));
-  transform-origin: left;
-}
-
-// --- Неоновий курсор (лише миша) ---
-.cursor {
-  display: none;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .js .cursor {
-    display: block;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 150;
-    width: 28px;
-    height: 28px;
-    margin: -14px 0 0 -14px;
-    border: 2px solid $color-neon;
-    border-radius: 50%;
-    pointer-events: none;
-    mix-blend-mode: difference;
-    opacity: 0;
-    transform: translate(var(--cx, -100px), var(--cy, -100px)) scale(var(--cs, 1));
-    transition:
-      transform 0.18s $ease,
-      opacity $duration-fast ease,
-      background-color $duration-fast ease;
-
-    &.is-active {
-      opacity: 1;
-    }
-
-    &.is-hover {
-      --cs: 2.2;
-      background-color: $color-neon;
-    }
-  }
-}
-
-// --- Поява при прокрутці (IntersectionObserver додає .is-visible) ---
-.js .reveal {
-  opacity: 0;
-  transform: translateY(40px);
-  filter: blur(6px);
-  transition:
-    opacity 0.9s $ease,
-    transform 0.9s $ease,
-    filter 0.9s $ease;
-  transition-delay: var(--delay, 0s);
-
-  &.is-visible {
-    opacity: 1;
-    transform: none;
-    filter: none;
-  }
-}
-
-// --- 3D-нахил карток (main.js задає --rx / --ry) ---
-[data-tilt] {
-  transform-style: preserve-3d;
-}
-
-.js [data-tilt].is-visible:hover {
-  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px);
-  transition-duration: 0.15s;
-}
-
-// --- Павук, що гойдається ---
-.spider {
-  position: absolute;
-  top: 0;
-  right: clamp(24px, 12vw, 220px);
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: $color-black;
-  transform-origin: top center;
-  animation:
-    spider-drop 2.2s $ease 1.4s both,
-    spider-swing 4s ease-in-out 3.6s infinite;
-
-  &__thread {
-    width: 1px;
-    height: clamp(120px, 26vh, 260px);
-    background-image: linear-gradient(transparent, color.change($color-white, $alpha: 0.7));
-  }
-
-  &__body {
-    width: 42px;
-    height: 42px;
-    color: $color-black;
-    filter: drop-shadow(0 0 6px color.change($color-neon, $alpha: 0.9));
-  }
-}
 
 // --- Вертикальний напис та тег у герої ---
 .hero__vertical {
@@ -203,15 +44,12 @@ body::after {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: $color-neon;
-  opacity: 0;
-  animation: fade-up 0.9s $ease 0.75s forwards;
 
   &-dot {
     width: 8px;
     height: 8px;
     border-radius: 50%;
     background-color: $color-neon;
-    animation: pulse 1.4s ease-in-out infinite;
   }
 }
 
@@ -530,10 +368,6 @@ body::after {
   .menu-board:has(#cat-#{$cat}:checked) .card:not(.card--#{$cat}) {
     display: none;
   }
-
-  .menu-board:has(#cat-#{$cat}:checked) .card--#{$cat} {
-    animation: fade-in 0.5s ease;
-  }
 }
 
 // --- Подія Billie Fridays з відліком ---
@@ -557,43 +391,6 @@ body::after {
   &__text {
     max-width: 48ch;
     margin-bottom: $space * 4;
-    color: var(--c-muted);
-  }
-}
-
-.countdown {
-  display: flex;
-  flex-wrap: wrap;
-  gap: $space * 1.5;
-  margin-bottom: $space * 4;
-
-  &__cell {
-    display: grid;
-    justify-items: center;
-    min-width: 84px;
-    padding: $space * 1.75 $space * 1.5;
-    border: 1px solid color.change($color-neon, $alpha: 0.4);
-    border-radius: $radius-sm;
-    background-color: color.change($color-black, $alpha: 0.6);
-    backdrop-filter: blur(6px);
-  }
-
-  &__num {
-    font-family: $font-display;
-    font-stretch: 125%;
-    font-size: clamp(1.8rem, 1.4rem + 2vw, 2.8rem);
-    font-weight: 900;
-    line-height: 1;
-    color: $color-neon;
-    font-variant-numeric: tabular-nums;
-  }
-
-  &__label {
-    margin-top: $space * 0.5;
-    font-family: $font-mono;
-    font-size: 0.68rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
     color: var(--c-muted);
   }
 }

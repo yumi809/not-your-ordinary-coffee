@@ -13,5 +13,3 @@ header.header
       ul.nav__list
         each item in nav
           +nav-item(item, item.id === page.id)
-
-    button.theme-toggle(type='button' data-theme-toggle aria-label='Змінити тему (темна / світла)')
